@@ -1,6 +1,6 @@
 JMATRW is a Java library to read (and in future write) *.mat files. It is an under development library.
 
-Here, a snippet which demonstrate how to use JMATRW to read a mat file.
+Here, a snippet which demonstrates how to use JMATRW to read a mat file.
 
     //Open the file.
     InputStream fis = /* create here the file input stream */;
